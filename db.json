@@ -1,0 +1,476 @@
+{
+  "games": [
+    {
+      "players": [
+        "Alice",
+        "Bob",
+        "Charlie",
+        "Diana",
+        "Emma",
+        "Frank",
+        "Grace",
+        "Henry"
+      ],
+      "createdAt": "2025-11-08T14:54:00.166Z",
+      "status": "active",
+      "id": 1
+    }
+  ],
+  "rounds": [
+    {
+      "gameId": 1,
+      "roundNumber": 1,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 1
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 2,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 2
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 3,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 3
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 4,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 4
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 5,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 5
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 6,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 6
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 7,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 7
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 8,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 8
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 9,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 9
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 10,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 10
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 11,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 11
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 12,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 12
+    },
+    {
+      "gameId": 1,
+      "roundNumber": 13,
+      "bids": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "actual": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "scores": {
+        "Alice": null,
+        "Bob": null,
+        "Charlie": null,
+        "Diana": null,
+        "Emma": null,
+        "Frank": null,
+        "Grace": null,
+        "Henry": null
+      },
+      "id": 13
+    }
+  ]
+}
